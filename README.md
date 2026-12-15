@@ -158,4 +158,4 @@ No credentials, access keys or API keys are stored in this repository. AWS acces
 
 **Mridul Sharma**, aspiring Data Engineer
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [GitHub](https://github.com/YOUR-HANDLE)
+[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
