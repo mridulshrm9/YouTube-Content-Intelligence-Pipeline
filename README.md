@@ -2,8 +2,6 @@
 
 **A serverless, AWS-powered data engineering and analytics platform** that brings fragmented YouTube trending data from 10 countries into one standardized, queryable, always-current analytics environment, built on the Medallion (Bronze → Silver → Gold) architecture.
 
-> Client-simulation project built during the Industry Training Programme 2026, Department of Information Technology, Manipal University Jaipur.
-
 ---
 
 ## The Problem
@@ -158,7 +156,6 @@ No credentials, access keys or API keys are stored in this repository. AWS acces
 
 ## Author
 
-**Mridul Sharma**, B.Tech Information Technology, Manipal University Jaipur
-Project Guide: Dr. Vineeta Soni
+**Mridul Sharma**, aspiring Data Engineer
 
 [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [GitHub](https://github.com/YOUR-HANDLE)
