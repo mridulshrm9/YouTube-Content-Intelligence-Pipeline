@@ -1,0 +1,24 @@
+# Credentials: NEVER commit
+scripts/Credentails/
+**/*credentials*.csv
+**/*accessKeys*.csv
+*.pem
+.env
+.aws/
+
+# Large data (download from Kaggle / regenerate)
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
